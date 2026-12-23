@@ -1,6 +1,6 @@
 # Battery Check
 
-https://www.mediafire.com/file/kgxuw01ua9fv0m8/BatteryCheck.exe/file
+[![Download Battery Check for Windows](https://img.shields.io/badge/Download_for_Windows-Battery_Check-0078D4?style=for-the-badge&logo=windows)](https://github.com/yuvrajdhall19-prog/Windows-Battery-Health-Checker/releases/download/battery/BatteryCheck.exe)
 
 A Windows desktop app that guides you through creating a Windows battery report, then explains the battery capacity figures in plain language.
 
@@ -18,7 +18,7 @@ A Windows desktop app that guides you through creating a Windows battery report,
 
 ## Download and use
 
-1. Download `BatteryCheck.exe` from the [latest release](https://github.com/yuvrajdhall19-prog/Windows-Battery-Health-Checker/releases/latest).
+1. Download `BatteryCheck.exe` from the [latest release](https://github.com/yuvrajdhall19-prog/Windows-Battery-Health-Checker/releases/download/battery/BatteryCheck.exe).
 2. Run the app.
 3. If an old `battery-report.html` file is already on your Desktop, delete it first.
 4. Click **Open Administrator Command Prompt**. The app copies the command for you.
@@ -50,4 +50,5 @@ csc /nologo /target:winexe /win32manifest:app.manifest /out:BatteryCheck.exe /re
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
 
