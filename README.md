@@ -4,7 +4,6 @@
 
 A Windows desktop app that guides you through creating a Windows battery report, then explains the battery capacity figures in plain language.
 
-> The download badge works after a GitHub Release is published with `BatteryCheck.exe` attached as a release asset.
 
 ## Features
 
