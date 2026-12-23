@@ -1,6 +1,6 @@
 # Battery Check
 
-[![Download Battery Check for Windows](https://img.shields.io/badge/Download_for_Windows-Battery_Check-0078D4?style=for-the-badge&logo=windows)](https://github.com/yuvrajdhall19-prog/Windows-Battery-Health-Checker/releases/latest/download/BatteryCheck.exe)
+https://www.mediafire.com/file/kgxuw01ua9fv0m8/BatteryCheck.exe/file
 
 A Windows desktop app that guides you through creating a Windows battery report, then explains the battery capacity figures in plain language.
 
